@@ -7,8 +7,8 @@
  * Version: 2.0.0
  * Author: PacificDev
  * Author URI: https://pacificdev.com/
- * Requires at least: 6.0
- * Requires PHP: 8.1
+ * Requires at least: 6.5
+ * Requires PHP: 8.2
  * Text Domain: fuse
  * Domain Path: /languages
  */
