@@ -1,0 +1,90 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Composer
+composer.lock
+
+# PHPUnit
+.phpunit.cache/
+.phpunit.result.cache
+phpunit.xml
+
+# Logs
+*.log
+*.log.*
+
+# Cache files
+.cache/
+*.cache
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.thumbsdb
+desktop.ini
+
+# Windows
+*.lnk
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.code-workspace
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Cursor
+.cursor/
+
+# PHPStorm
+.phpstorm.meta.php
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Build files
+/build/
+/dist/
+*.zip
+*.tar.gz
+*.tar
+
+# Environment files
+.env
+.env.local
+.env.*.local
+wp-cli.local.yml
+
+# Test coverage
+coverage/
+.nyc_output/
+.phpunit.cache/
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Documentation build
+/docs/_build/
