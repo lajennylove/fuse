@@ -12,10 +12,13 @@ composer.lock
 # Logs
 *.log
 *.log.*
+error_log
 
 # Cache files
 .cache/
 *.cache
+.php_cs.cache
+.php-cs-fixer.cache
 
 # OS Files
 .DS_Store
@@ -61,6 +64,8 @@ $RECYCLE.BIN/
 *.bak
 *.backup
 *.old
+*.orig
+*.patch
 
 # Build files
 /build/
@@ -78,7 +83,6 @@ wp-cli.local.yml
 # Test coverage
 coverage/
 .nyc_output/
-.phpunit.cache/
 
 # Database
 *.sql
